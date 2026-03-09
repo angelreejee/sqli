@@ -1,0 +1,54 @@
+body{
+    font-family:"Comic Sans MS","Comic Sans",cursive;
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    border:0.5 px solid black;
+    padding:30px;
+    width:350px;
+    text-align:center;
+    background:white;
+    border-radius:10px;
+}
+
+h2{ margin-bottom:25px; }
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.form-group{
+    display:flex;
+    align-items:center;
+}
+
+label{
+    width:90px;
+    text-align:left;
+}
+
+input{
+    flex:1;
+    padding:8px;
+    border:1px solid #ccc;
+    font-family:inherit;
+    border-radius:8px;
+}
+
+button{
+    margin-top:10px;
+    padding:10px;
+    background:black;
+    color:white;
+    border:none;
+    font-family:inherit;
+    border-radius:8px; 
+    cursor:pointer;
+}
